@@ -1,0 +1,8 @@
+node_modules/
+dist/
+.env
+*.log
+.DS_Store
+backend/courtside.db
+backend/courtside.db-shm
+backend/courtside.db-wal
